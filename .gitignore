@@ -1,0 +1,6 @@
+﻿node_modules/
+*.log
+.DS_Store
+selftest-output.txt
+功能证明.png
+make-evidence.py

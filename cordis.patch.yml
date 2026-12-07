@@ -1,0 +1,9 @@
+# @local/dsh-napcat-qq 的挂载声明：
+# 把这个插件的行（entry）插进 DSH 配置树。
+# 想改配置不要改这里（更新包会被覆盖），改 profile 的 cordis.patch.yml：
+#   - id: '@local/dsh-napcat-qq'
+#     config:
+#       port: 8765
+- insert:
+    - id: '@local/dsh-napcat-qq'
+      name: '@local/dsh-napcat-qq'
