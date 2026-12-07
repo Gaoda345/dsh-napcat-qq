@@ -127,7 +127,7 @@ node selftest.mjs
 用假的 `ctx` + 假的 OneBot API，覆盖 17 项断言：建会话、文本投递、权限写入、审批放行/拒绝、
 回复发送与分片、消息去重、群聊 @ 判定、CQ 码解析、错误回合回报。
 
-![自测报告](assets/selftest-report.png)
+![自测报告](selftest-report.png)
 
 ## 实现要点（给二次开发者）
 
